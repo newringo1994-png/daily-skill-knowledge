@@ -1,7 +1,7 @@
 # Daily Skill Digest — 2026-12-31
 
 > Automated daily briefing for **coding**, **Three.js / WebGPU / VRM game dev**, and **AI image generation**.
-> Generated at `2026-12-31T20:11:28.629Z`
+> Generated at `2026-12-31T20:12:08.492Z`
 
 ## 1. Tracked Stack Releases
 
@@ -28,11 +28,11 @@
 - **[SkyeShark/eidoverse-video](https://github.com/SkyeShark/eidoverse-video)** (★ 155, updated 2026-12-31) — Video-production toolkit for AI agents: Deno + WebGPU + three.js/TSL render engine with VRM character locomotion, simulations, effects, and a full audio pipeline — real-time GPU r…
 
 ### AI Image & 3D Asset Generation
+- **[aqm857886159/Nomi](https://github.com/aqm857886159/Nomi)** (★ 729, updated 2026-12-31) — Free, open-source desktop app for AI video ads: product photo in, finished ad out. 做 AI 广告片的开源桌面软件。
 - **[Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe)** (★ 196, updated 2026-12-31) — A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.
 - **[alisson-anjos/MAGI-2-ComfyUI](https://github.com/alisson-anjos/MAGI-2-ComfyUI)** (★ 148, updated 2026-12-31) — ComfyUI custom nodes for running 482B MAGI-2 W4A8 + Qwen3.5-27B W4A8 on consumer <=32 GB VRAM GPUs (single-file & sharded NVMe streaming, Triton grouped MoE)
 - **[islandmed/SculptForge](https://github.com/islandmed/SculptForge)** (★ 966, updated 2026-12-31) — The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian spl…
 - **[sfumato-ai/tela](https://github.com/sfumato-ai/tela)** (★ 3524, updated 2026-12-31) — Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
-- **[Comfy-Org/ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager)** (★ 17225, updated 2026-12-31) — ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyU…
 
 ## 3. Technical Discussions (Hacker News, Last 7 Days)
 
