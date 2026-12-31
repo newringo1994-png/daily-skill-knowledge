@@ -1,0 +1,49 @@
+{
+  "trackedRepos": [
+    "mrdoob/three.js",
+    "pixiv/three-vrm",
+    "donmccurdy/glTF-Transform",
+    "gkjohnson/three-mesh-bvh",
+    "isaac-mason/recast-navigation-js",
+    "vitejs/vite",
+    "microsoft/TypeScript"
+  ],
+  "githubTopicQueries": [
+    {
+      "label": "Three.js, WebGPU & TSL",
+      "query": "threejs webgpu stars:>30"
+    },
+    {
+      "label": "VRM & Three.js Game Dev",
+      "query": "three-vrm stars:>10"
+    },
+    {
+      "label": "AI Image & 3D Asset Generation",
+      "query": "comfyui OR \"image-to-3d\" stars:>100"
+    }
+  ],
+  "hackerNewsQueries": [
+    {
+      "label": "Three.js & WebGPU",
+      "terms": ["three.js", "WebGPU", "WGSL"]
+    },
+    {
+      "label": "Game Dev & Shaders",
+      "terms": ["gamedev", "shader", "pathfinding"]
+    },
+    {
+      "label": "AI Image & 3D Generation",
+      "terms": ["image generation", "diffusion", "3D generation"]
+    }
+  ],
+  "arxivQueries": [
+    {
+      "label": "Graphics & Real-Time Rendering (cs.GR)",
+      "query": "cat:cs.GR AND (rendering OR shader OR mesh OR \"real-time\" OR animation)"
+    },
+    {
+      "label": "Image & 3D Asset Generation (cs.CV)",
+      "query": "cat:cs.CV AND (\"image generation\" OR \"texture synthesis\" OR \"3D asset\" OR \"character consistency\")"
+    }
+  ]
+}
