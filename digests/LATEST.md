@@ -1,7 +1,7 @@
-# Daily Skill Digest — 2026-12-31
+# Daily Skill Digest — 2027-01-01
 
 > Automated daily briefing for **coding**, **Three.js / WebGPU / VRM game dev**, and **AI image generation**.
-> Generated at `2026-12-31T20:12:08.492Z`
+> Generated at `2027-01-01T01:55:37.064Z`
 
 ## 1. Tracked Stack Releases
 
@@ -12,32 +12,32 @@
 | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) | [v4.5.1](https://github.com/donmccurdy/glTF-Transform/releases/tag/v4.5.1) | - | stable | Latest tag (no GitHub Release body). |
 | [gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) | [v0.10.1](https://github.com/gkjohnson/three-mesh-bvh/releases/tag/v0.10.1) | 2026-12-09 | stable | Fixed - wgslTagFn: Reading a function call's type before the function node is set up throwing an error. - LineLoopBVH: Closing the loop to the vertex after the draw range rather than its first vertex. - BVHComputeData: Meshes with morph ta… |
 | [isaac-mason/recast-navigation-js](https://github.com/isaac-mason/recast-navigation-js) | [recast-navigation@0.44.0](https://github.com/isaac-mason/recast-navigation-js/releases/tag/recast-navigation%400.44.0) | 2026-10-30 | stable | What's Changed fix: 499 typescript 5.9 compatibility by @nyan-left in https://github.com/isaac-mason/recast-navigation-js/pull/500 chore: tooling refresh - pnpm, examples, github pages website, release workflow by @isaac-mason in https://g… |
-| [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) | 2026-12-24 | NEW (<=7d) | Bug Fixes asset: cache built URLs by inlining policy ( 24384) (e2abf05) asset: check the loaded module when deciding whether to inline an entry asset ( 24278) (46e06b1) bundled-dev: don't lose an update when a page connects after it ( 2456… |
+| [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) | 2026-12-24 | stable | Bug Fixes asset: cache built URLs by inlining policy ( 24384) (e2abf05) asset: check the loaded module when deciding whether to inline an entry asset ( 24278) (46e06b1) bundled-dev: don't lose an update when a page connects after it ( 2456… |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2) | 2026-12-17 | stable | Downloads are available on npm. |
 
 ## 2. Active Open-Source Repositories (Updated Last 7 Days)
 
 ### Three.js, WebGPU & TSL
-- **[meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)** (★ 1163, updated 2026-12-31) — The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.
-- **[ThreeNativeHQ/threenative-engine](https://github.com/ThreeNativeHQ/threenative-engine)** (★ 72, updated 2026-12-31) — ThreeNative — a small, vanilla-Three.js-first game framework for WebGPU games. Same source on web and native.
-- **[Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench)** (★ 924, updated 2026-12-31) — AI全能测评 | AI All-Round Bench: a benchmark suite for AI coding agents on autonomous, end-to-end tasks under uniform conditions. Topics: AI Decathlon (13 scored tasks), AI Aesthetics…
-- **[eugenehp/threers](https://github.com/eugenehp/threers)** (★ 88, updated 2026-12-31) — Drop-in three.js replacement in Rust: one core renders natively, headless and in the browser on WebGPU or WebGL2. THREE. API, path tracing, Gaussian splats, physics, OpenSCAD/CAD…
-- **[Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space)** (★ 210, updated 2026-12-31) — 打开网页就能玩的太空探索游戏：1,024 个程序化恒星系，从轨道一路飞到草地上，没有加载画面。 | A space exploration game in your browser: 1,024 procedural star systems, seamless flight from orbit to the grass.
+- **[felixpy/tailfin](https://github.com/felixpy/tailfin)** (★ 722, updated 2027-01-01) — An open-source flight simulator built with Three.js and WebGPU. Fly anywhere on Earth, jump from a sky park in a wingsuit or ride a space elevator to orbit.
+- **[WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** (★ 1211, updated 2027-01-01) — High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Includes a converter to build streamable RAD or SOG scenes with multiple lods.
+- **[pascalorg/editor](https://github.com/pascalorg/editor)** (★ 27149, updated 2027-01-01) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+- **[ndr3svt/humanLab](https://github.com/ndr3svt/humanLab)** (★ 61, updated 2027-01-01) — Parametric 3D human character in the browser (Three.js + Meta MHR) with simulated hair, clothing, emotions, actions, and ~1 KB JSON recipes.
+- **[Aurtechmx/openlidarviewer](https://github.com/Aurtechmx/openlidarviewer)** (★ 40, updated 2027-01-01) — LiDAR and point-cloud viewer that runs in the browser. Open LAS, LAZ, E57, PLY, OBJ, glTF and PCD files, or stream COPC, EPT and 3D Tiles. Measure, classify, cut profiles, build t…
 
 ### VRM & Three.js Game Dev
 - **[SkyeShark/eidoverse-video](https://github.com/SkyeShark/eidoverse-video)** (★ 155, updated 2026-12-31) — Video-production toolkit for AI agents: Deno + WebGPU + three.js/TSL render engine with VRM character locomotion, simulations, effects, and a full audio pipeline — real-time GPU r…
 
 ### AI Image & 3D Asset Generation
-- **[aqm857886159/Nomi](https://github.com/aqm857886159/Nomi)** (★ 729, updated 2026-12-31) — Free, open-source desktop app for AI video ads: product photo in, finished ad out. 做 AI 广告片的开源桌面软件。
-- **[Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe)** (★ 196, updated 2026-12-31) — A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.
-- **[alisson-anjos/MAGI-2-ComfyUI](https://github.com/alisson-anjos/MAGI-2-ComfyUI)** (★ 148, updated 2026-12-31) — ComfyUI custom nodes for running 482B MAGI-2 W4A8 + Qwen3.5-27B W4A8 on consumer <=32 GB VRAM GPUs (single-file & sharded NVMe streaming, Triton grouped MoE)
-- **[islandmed/SculptForge](https://github.com/islandmed/SculptForge)** (★ 966, updated 2026-12-31) — The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian spl…
-- **[sfumato-ai/tela](https://github.com/sfumato-ai/tela)** (★ 3524, updated 2026-12-31) — Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
+- **[islandmed/SculptForge](https://github.com/islandmed/SculptForge)** (★ 981, updated 2027-01-01) — The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian spl…
+- **[anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas)** (★ 768, updated 2027-01-01) — ComfyUI-style agent-native infinite canvas directly controllable by Claude (MCP), Codex & Cursor — AI film, anime drama & multimodal workflow (1.84M+ views) | Claude / MCP 可直接操控的类…
+- **[alisson-anjos/MAGI-2-ComfyUI](https://github.com/alisson-anjos/MAGI-2-ComfyUI)** (★ 149, updated 2027-01-01) — ComfyUI custom nodes for running 482B MAGI-2 W4A8 + Qwen3.5-27B W4A8 on consumer <=32 GB VRAM GPUs (single-file & sharded NVMe streaming, Triton grouped MoE)
+- **[Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe)** (★ 270, updated 2027-01-01) — A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.
+- **[willmiao/ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager)** (★ 1725, updated 2027-01-01) — Visual model, recipe, and workflow manager with deep ComfyUI integration: custom loader and metadata nodes, one-click workflow actions, downloads, organization, and standalone sup…
 
 ## 3. Technical Discussions (Hacker News, Last 7 Days)
 
 ### Three.js & WebGPU
-- [Claymation with Three.js](https://github.com/fournarin/claymation) (964 pts · [160 comments](https://news.ycombinator.com/item?id=51090336))
+- [Claymation with Three.js](https://github.com/fournarin/claymation) (964 pts · [161 comments](https://news.ycombinator.com/item?id=51090336))
 - [Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay](https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/) (81 pts · [6 comments](https://news.ycombinator.com/item?id=51053626))
 - [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) (19 pts · [2 comments](https://news.ycombinator.com/item?id=51096951))
 
