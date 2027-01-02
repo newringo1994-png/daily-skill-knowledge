@@ -1,7 +1,7 @@
-# Daily Skill Digest — 2027-01-01
+# Daily Skill Digest — 2027-01-02
 
 > Automated daily briefing for **coding**, **Three.js / WebGPU / VRM game dev**, and **AI image generation**.
-> Generated at `2027-01-01T01:55:37.064Z`
+> Generated at `2027-01-02T01:46:45.284Z`
 
 ## 1. Tracked Stack Releases
 
@@ -18,50 +18,52 @@
 ## 2. Active Open-Source Repositories (Updated Last 7 Days)
 
 ### Three.js, WebGPU & TSL
-- **[felixpy/tailfin](https://github.com/felixpy/tailfin)** (★ 722, updated 2027-01-01) — An open-source flight simulator built with Three.js and WebGPU. Fly anywhere on Earth, jump from a sky park in a wingsuit or ride a space elevator to orbit.
-- **[WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite)** (★ 1211, updated 2027-01-01) — High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Includes a converter to build streamable RAD or SOG scenes with multiple lods.
-- **[pascalorg/editor](https://github.com/pascalorg/editor)** (★ 27149, updated 2027-01-01) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
-- **[ndr3svt/humanLab](https://github.com/ndr3svt/humanLab)** (★ 61, updated 2027-01-01) — Parametric 3D human character in the browser (Three.js + Meta MHR) with simulated hair, clothing, emotions, actions, and ~1 KB JSON recipes.
-- **[Aurtechmx/openlidarviewer](https://github.com/Aurtechmx/openlidarviewer)** (★ 40, updated 2027-01-01) — LiDAR and point-cloud viewer that runs in the browser. Open LAS, LAZ, E57, PLY, OBJ, glTF and PCD files, or stream COPC, EPT and 3D Tiles. Measure, classify, cut profiles, build t…
+- **[ThreeNativeHQ/threeblood](https://github.com/ThreeNativeHQ/threeblood)** (★ 239, updated 2027-01-02) — The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.
+- **[metavert-io/daedala](https://github.com/metavert-io/daedala)** (★ 31, updated 2027-01-02) — Procedural 3D and physics simulation for three.js and WebGPU, built for AI agents to drive.
+- **[Eray114514/Deep-Space](https://github.com/Eray114514/Deep-Space)** (★ 223, updated 2027-01-02) — 打开网页就能玩的太空探索游戏：1,024 个程序化恒星系，从轨道一路飞到草地上，没有加载画面。 | A space exploration game in your browser: 1,024 procedural star systems, seamless flight from orbit to the grass.
+- **[Glenn332/Empire-At-War-Browser-Edition](https://github.com/Glenn332/Empire-At-War-Browser-Edition)** (★ 193, updated 2027-01-01) — Star Wars: Empire at War and Forces of Corruption in your browser, on a new engine built for huge battles. Bring your own copy of the game.
+- **[maxliebscher/GeoloJS](https://github.com/maxliebscher/GeoloJS)** (★ 94, updated 2027-01-01) — Procedural rock formations for Three.js and headless geometry pipelines. Follow the same sandstone from bedrock to fractured slabs, river cobbles and gravel.
 
 ### VRM & Three.js Game Dev
-- **[SkyeShark/eidoverse-video](https://github.com/SkyeShark/eidoverse-video)** (★ 155, updated 2026-12-31) — Video-production toolkit for AI agents: Deno + WebGPU + three.js/TSL render engine with VRM character locomotion, simulations, effects, and a full audio pipeline — real-time GPU r…
+- **[SkyeShark/eidoverse-video](https://github.com/SkyeShark/eidoverse-video)** (★ 156, updated 2027-01-01) — Video-production toolkit for AI agents: Deno + WebGPU + three.js/TSL render engine with VRM character locomotion, simulations, effects, and a full audio pipeline — real-time GPU r…
+- **[hyp3rclaw/crayon-humans](https://github.com/hyp3rclaw/crayon-humans)** (★ 207, updated 2027-01-01) — Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/US…
+- **[CGIC-AI/hermes-psfn-avatar](https://github.com/CGIC-AI/hermes-psfn-avatar)** (★ 18, updated 2027-01-01) — 3D VRM VTuber & companion avatar overlay for Hermes Desktop and Web Dashboard (Three.js + @pixiv/three-vrm, 42 ARDY motion clips, 27 GoEmotions moods, PSFN Lite bridge)
 
 ### AI Image & 3D Asset Generation
-- **[islandmed/SculptForge](https://github.com/islandmed/SculptForge)** (★ 981, updated 2027-01-01) — The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian spl…
-- **[anymouschina/TapCanvas](https://github.com/anymouschina/TapCanvas)** (★ 768, updated 2027-01-01) — ComfyUI-style agent-native infinite canvas directly controllable by Claude (MCP), Codex & Cursor — AI film, anime drama & multimodal workflow (1.84M+ views) | Claude / MCP 可直接操控的类…
-- **[alisson-anjos/MAGI-2-ComfyUI](https://github.com/alisson-anjos/MAGI-2-ComfyUI)** (★ 149, updated 2027-01-01) — ComfyUI custom nodes for running 482B MAGI-2 W4A8 + Qwen3.5-27B W4A8 on consumer <=32 GB VRAM GPUs (single-file & sharded NVMe streaming, Triton grouped MoE)
-- **[Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe)** (★ 270, updated 2027-01-01) — A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.
-- **[willmiao/ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager)** (★ 1725, updated 2027-01-01) — Visual model, recipe, and workflow manager with deep ComfyUI integration: custom loader and metadata nodes, one-click workflow actions, downloads, organization, and standalone sup…
+- **[robertvoy/ComfyUI-Distributed](https://github.com/robertvoy/ComfyUI-Distributed)** (★ 669, updated 2027-01-02) — ComfyUI extension that enables multi-GPU processing locally, remotely and in the cloud
+- **[guaardvark/guaardvark](https://github.com/guaardvark/guaardvark)** (★ 445, updated 2027-01-02) — Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local vid…
+- **[sfumato-ai/tela](https://github.com/sfumato-ai/tela)** (★ 3578, updated 2027-01-02) — Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5
+- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** (★ 154297, updated 2027-01-02) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+- **[BrightRaider/universal-gpu-unlock](https://github.com/BrightRaider/universal-gpu-unlock)** (★ 291, updated 2027-01-02) — Universal UEFI pre-boot tensor-rate unlocker for NVIDIA GeForce RTX 40, 30 & 20 (Ada, Ampere & Turing) across Windows, PyTorch, CUDA & WSL2. Features ACPI S3 sleep persistence (Ad…
 
 ## 3. Technical Discussions (Hacker News, Last 7 Days)
 
 ### Three.js & WebGPU
 - [Claymation with Three.js](https://github.com/fournarin/claymation) (964 pts · [161 comments](https://news.ycombinator.com/item?id=51090336))
-- [Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay](https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/) (81 pts · [6 comments](https://news.ycombinator.com/item?id=51053626))
-- [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) (19 pts · [2 comments](https://news.ycombinator.com/item?id=51096951))
+- [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) (36 pts · [6 comments](https://news.ycombinator.com/item?id=51096951))
 
 ### Game Dev & Shaders
-- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (242 pts · [400 comments](https://news.ycombinator.com/item?id=51063812))
+- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (242 pts · [399 comments](https://news.ycombinator.com/item?id=51063812))
 - [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/) (28 pts · [21 comments](https://news.ycombinator.com/item?id=51078967))
 
 ### AI Image & 3D Generation
 - [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587) (65 pts · [76 comments](https://news.ycombinator.com/item?id=51067587))
 - [An image diffusion model inside a font](https://glyphs.maxbridgland.com/) (58 pts · [8 comments](https://news.ycombinator.com/item?id=51099688))
+- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/) (54 pts · [5 comments](https://news.ycombinator.com/item?id=51143447))
 
 ## 4. Recent Research Papers (arXiv)
 
 ### Graphics & Real-Time Rendering (cs.GR)
-- **[City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction](http://arxiv.org/abs/2612.48892v1)** (2026-12-30) — High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfa…
-- **[HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting](http://arxiv.org/abs/2612.47900v1)** (2026-12-30) — 3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident f…
-- **[Computational Design of Visuotactile Lattices](http://arxiv.org/abs/2612.47772v1)** (2026-12-30) — Tactile sensing is essential for contact-rich robotic tasks, yet high performance and low-cost fabrication remain difficult to reconcile. Electrical and magnetic sensors can be cheaper, but they ofte…
-- **[Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents](http://arxiv.org/abs/2612.47492v1)** (2026-12-29) — Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally…
+- **[LEGO SAM: Segment Any LEGO Model through Chain of Disassembly](http://arxiv.org/abs/2612.51139v1)** (2026-12-31) — This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-…
+- **[CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting](http://arxiv.org/abs/2612.51075v1)** (2026-12-31) — CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT…
+- **[PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting](http://arxiv.org/abs/2612.51054v1)** (2026-12-31) — PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many camer…
+- **[The Next Step in 3D Generation Post-Training](http://arxiv.org/abs/2612.50153v1)** (2026-12-31) — Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing metho…
 
 ### Image & 3D Asset Generation (cs.CV)
-- **[Image Generation Is Not Pixel Reconstruction](http://arxiv.org/abs/2612.49053v1)** (2026-12-30) — Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of…
-- **[The Plankton Imaging Format (PIF): A Common Format, Library and Toolkit for Harmonizing Image Data across Instruments and Deployments](http://arxiv.org/abs/2612.49013v1)** (2026-12-30) — To investigate plankton and particle dynamics in terms of species diversity, ecosystem health, and carbon fluxes, a variety of in situ imaging systems and benchtop instruments have been developed and…
-- **[R-DiT: Recursive Diffusion Transformers](http://arxiv.org/abs/2612.48479v1)** (2026-12-30) — Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling dept…
-- **[FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation](http://arxiv.org/abs/2612.48368v1)** (2026-12-30) — Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no d…
+- **[CulturalScenes: Do Image Generators Respect Local Cultural Norms?](http://arxiv.org/abs/2612.50873v1)** (2026-12-31) — While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators acc…
+- **[ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos](http://arxiv.org/abs/2612.50313v1)** (2026-12-31) — Inserting vehicles into real driving videos offers a controllable way to create test scenarios, yet an inserted vehicle looks real only if it is lit like its surroundings and casts a shadow that agre…
+- **[When Perspective Becomes Control: Verifying Role-Conditioned Image Generation](http://arxiv.org/abs/2612.50114v1)** (2026-12-31) — Role prompts are increasingly used in image generation as a soft form of control, allowing users to render scenes from perspectives such as a newcomer, visitor, local resident, or urban planner. Unli…
+- **[Radar2Cam: 4D-Radar-to-Camera Image Generation with Detector Consistency and Camera-Plane Radar Tokens](http://arxiv.org/abs/2612.50074v1)** (2026-12-31) — Cameras lose vehicles at night and in bad weather, whereas 4D imaging radar keeps measuring, but its sparse point cloud is not intuitive to a human. A camera view generated from radar could serve rem…
 
 ---
 _To merge insights from this digest into your Antigravity skills database, ask Antigravity: `run daily skill learner`._
